@@ -1,0 +1,64 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0B1120" />
+
+  <!-- Subtle architectural grid lines -->
+  <g stroke="#273449" stroke-opacity="0.35" stroke-width="1">
+    <line x1="120" y1="0" x2="120" y2="630" />
+    <line x1="1080" y1="0" x2="1080" y2="630" />
+    <line x1="0" y1="100" x2="1200" y2="100" />
+    <line x1="0" y1="530" x2="1200" y2="530" />
+  </g>
+
+  <!-- Main container card -->
+  <rect x="72" y="64" width="1056" height="502" rx="20" fill="#111827" stroke="#273449" stroke-width="2" />
+
+  <!-- Top window bar -->
+  <rect x="72" y="64" width="1056" height="54" rx="20" fill="#1F2937" />
+  <rect x="72" y="98" width="1056" height="20" fill="#1F2937" />
+  <line x1="72" y1="118" x2="1128" y2="118" stroke="#273449" stroke-width="2" />
+
+  <!-- Window dots -->
+  <circle cx="110" cy="91" r="6" fill="#273449" />
+  <circle cx="132" cy="91" r="6" fill="#273449" />
+  <circle cx="154" cy="91" r="6" fill="#273449" />
+  <text x="1084" y="96" text-anchor="end" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16">
+    herbertneto.pages.dev
+  </text>
+
+  <!-- Monogram HN badge -->
+  <rect x="128" y="162" width="68" height="68" rx="14" fill="#0B1120" stroke="#2563EB" stroke-width="2" />
+  <text x="162" y="205" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" font-weight="700">
+    HN
+  </text>
+
+  <!-- Role chip -->
+  <rect x="218" y="175" width="316" height="42" rx="10" fill="#1F2937" stroke="#273449" stroke-width="1.5" />
+  <text x="238" y="202" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600">
+    Desenvolvedor de Software
+  </text>
+
+  <!-- Name and headline -->
+  <text x="128" y="302" fill="#F9FAFB" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="60" font-weight="700" letter-spacing="-1">
+    Herbert Neto
+  </text>
+
+  <text x="128" y="362" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" font-weight="500">
+    &gt; Tecnologia aplicada a problemas reais.
+  </text>
+
+  <text x="128" y="420" fill="#9CA3AF" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="24" font-weight="400">
+    Desenvolvimento de sites, sistemas web e automações sob medida.
+  </text>
+
+  <!-- Bottom metadata bar -->
+  <line x1="128" y1="472" x2="1072" y2="472" stroke="#273449" stroke-width="1.5" />
+
+  <text x="128" y="518" fill="#9CA3AF" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="19">
+    Pelotas, RS — Brasil • Atendimento presencial e remoto
+  </text>
+
+  <rect x="854" y="492" width="218" height="38" rx="8" fill="#2563EB" fill-opacity="0.18" stroke="#2563EB" stroke-width="1.5" />
+  <text x="963" y="517" text-anchor="middle" fill="#F9FAFB" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="600">
+    React • TS • Node • SQL
+  </text>
+</svg>

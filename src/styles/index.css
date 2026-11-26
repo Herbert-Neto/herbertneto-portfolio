@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-background: #0B1120;
+  --color-surface: #111827;
+  --color-surface-secondary: #1F2937;
+  --color-primary: #2563EB;
+  --color-accent: #38BDF8;
+  --color-text: #F9FAFB;
+  --color-muted: #9CA3AF;
+  --color-border: #273449;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    scroll-padding-top: 5rem;
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+    @apply bg-background text-text font-sans antialiased selection:bg-primary/30 selection:text-text;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading tracking-tight;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-accent;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
