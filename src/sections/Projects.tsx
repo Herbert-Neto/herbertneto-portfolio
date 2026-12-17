@@ -27,11 +27,11 @@ export function Projects() {
             <strong className="font-medium text-text">Transparência técnica:</strong> os itens
             abaixo são{' '}
             <strong className="font-medium text-accent">
-              Projetos Demonstrativos em desenvolvimento
+              Projetos Demonstrativos de cenários fictícios
             </strong>
-            , concebidos para demonstrar capacidade de arquitetura, design de interface e resolução
-            de fluxos práticos. As demonstrações interativas serão publicadas conforme cada módulo
-            for concluído.
+            , concebidos para demonstrar arquitetura, design de interface e resolução de fluxos
+            práticos — com demonstrações interativas já publicadas e novos módulos em
+            desenvolvimento.
           </p>
         </div>
 
@@ -100,7 +100,13 @@ export function Projects() {
                   <div className="mt-auto pt-6">
                     <div className="flex flex-wrap items-center gap-2.5 border-t border-border/80 pt-4">
                       {demoUrl ? (
-                        <Button href={demoUrl} external size="sm" className="w-full sm:w-auto">
+                        <Button
+                          href={demoUrl}
+                          external
+                          size="sm"
+                          aria-label={`Ver demonstração online de ${project.title}`}
+                          className="w-full sm:w-auto"
+                        >
                           <span>Ver demonstração</span>
                           <ExternalLink className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                         </Button>
@@ -112,6 +118,7 @@ export function Projects() {
                           external
                           variant="secondary"
                           size="sm"
+                          aria-label={`Ver repositório no GitHub de ${project.title}`}
                           className="w-full sm:w-auto"
                         >
                           <Github className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />

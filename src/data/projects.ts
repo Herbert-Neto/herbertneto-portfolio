@@ -3,25 +3,24 @@ import type { ProjectItem } from '../types';
 export const projects: ProjectItem[] = [
   {
     id: 'oficina-mecanica',
-    title: 'Site Demonstrativo — Oficina Mecânica',
+    title: 'Oficina Vértice — Site Institucional Demonstrativo',
     category: 'Site Comercial',
     isDemo: true,
-    statusLabel: 'Demo • Em Desenvolvimento',
+    statusLabel: 'Demo • Online',
     description:
-      'Vitrine digital demonstrativa projetada para oficinas mecânicas apresentarem serviços de manutenção preventiva e corretiva, diferenciais técnicos e solicitação rápida de orçamento via WhatsApp.',
+      'Site institucional demonstrativo desenvolvido para uma oficina mecânica fictícia, estruturado para apresentar serviços automotivos, processo de atendimento em etapas e fluxo completo de solicitação de orçamento com envio simulado.',
     highlights: [
-      'Catálogo de serviços automotivos por categoria',
-      'Bloco de agendamento rápido com CTA direto',
-      'Estrutura pensada para buscas locais e mobile',
+      'Catálogo de 6 serviços com pré-seleção direta no formulário',
+      'Formulário de orçamento com validação, máscara de telefone e simulação local',
+      'Navegação com seção ativa, FAQ interativo e acessibilidade completa',
     ],
-    technologies: ['React', 'TypeScript', 'Tailwind CSS', 'HTML5'],
+    technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Vite'],
     image: '/projects/oficina-mecanica.svg',
     imageAlt:
-      'Mockup de interface dark do site demonstrativo para oficina mecânica',
+      'Mockup de interface dark do site institucional demonstrativo Oficina Vértice',
     visualType: 'automotive-workshop',
-    // Preencher apenas quando a demonstração ou repositório público estiver publicado
-    demoUrl: '',
-    repoUrl: '',
+    demoUrl: 'https://oficinavertice.pages.dev/',
+    repoUrl: 'https://github.com/Herbert-Neto/demo-oficina-vertice',
   },
   {
     id: 'sistema-agendamento',
